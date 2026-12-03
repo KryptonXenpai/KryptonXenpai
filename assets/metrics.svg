@@ -1,0 +1,94 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="2" y="2" width="996" height="316" rx="8" fill="#060B13" stroke="#1D63B8" stroke-width="1.5" />
+  <line x1="2" y1="44" x2="998" y2="44" stroke="#1E293B" stroke-width="1" />
+
+  
+  <circle cx="24" cy="23" r="6" fill="#FF5F56" />
+  <circle cx="44" cy="23" r="6" fill="#FFBD2E" />
+  <circle cx="64" cy="23" r="6" fill="#27C93F" />
+
+  
+  <text x="90" y="27" fill="#00FFA3" font-family="&#39;Courier New&#39;, monospace" font-size="13" font-weight="bold" letter-spacing="1.5">/// CORE TECH STACK &amp; DEVELOPER METRICS ///</text>
+  <text x="974" y="27" fill="#3B82F6" font-family="&#39;Courier New&#39;, monospace" font-size="11.5" text-anchor="end" letter-spacing="1">SYSTEM NORMAL</text>
+
+  
+  <text x="36" y="82" fill="#F8FAFC" font-family="&#39;Courier New&#39;, monospace" font-size="13.5" font-weight="bold" letter-spacing="1">CORE DEVELOPMENT STACK</text>
+  <text x="36" y="102" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">Primary language &amp; framework proficiencies</text>
+
+  
+  <text x="36" y="138" fill="#F8FAFC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">Python</text>
+  <text x="102" y="138" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">· AI Agents, Flask &amp; ML</text>
+  <text x="470" y="138" fill="#38BDF8" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold" text-anchor="end">48%</text>
+  <rect x="36" y="146" width="434" height="8" rx="4" fill="#1E293B" />
+  <rect x="36" y="146" width="208" height="8" rx="4" fill="#38BDF8">
+    <animate attributeName="width" from="0" to="208" dur="1.4s" fill="freeze" />
+  </rect>
+
+  
+  <text x="36" y="186" fill="#F8FAFC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">JavaScript / UI</text>
+  <text x="166" y="186" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">· Single-File Web Apps</text>
+  <text x="470" y="186" fill="#00E5FF" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold" text-anchor="end">26%</text>
+  <rect x="36" y="194" width="434" height="8" rx="4" fill="#1E293B" />
+  <rect x="36" y="194" width="113" height="8" rx="4" fill="#00E5FF">
+    <animate attributeName="width" from="0" to="113" dur="1.4s" fill="freeze" />
+  </rect>
+
+  
+  <text x="36" y="234" fill="#F8FAFC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">C / C++ &amp; ESP32</text>
+  <text x="166" y="234" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">· Firmware &amp; Hardware</text>
+  <text x="470" y="234" fill="#00FFA3" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold" text-anchor="end">16%</text>
+  <rect x="36" y="242" width="434" height="8" rx="4" fill="#1E293B" />
+  <rect x="36" y="242" width="70" height="8" rx="4" fill="#00FFA3">
+    <animate attributeName="width" from="0" to="70" dur="1.4s" fill="freeze" />
+  </rect>
+
+  
+  <text x="36" y="282" fill="#F8FAFC" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">DSA &amp; DevOps</text>
+  <text x="142" y="282" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">· Graphs, Vercel &amp; Render</text>
+  <text x="470" y="282" fill="#FACC15" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold" text-anchor="end">10%</text>
+  <rect x="36" y="290" width="434" height="8" rx="4" fill="#1E293B" />
+  <rect x="36" y="290" width="44" height="8" rx="4" fill="#FACC15">
+    <animate attributeName="width" from="0" to="44" dur="1.4s" fill="freeze" />
+  </rect>
+
+  
+  <text x="524" y="82" fill="#F8FAFC" font-family="&#39;Courier New&#39;, monospace" font-size="13.5" font-weight="bold" letter-spacing="1">PROFILE &amp; ENGINEERING METRICS</text>
+  <text x="524" y="102" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="11.5">Verified operator milestones &amp; standards</text>
+
+  
+  <rect x="524" y="118" width="212" height="80" rx="6" fill="#0B1322" stroke="#1E293B" stroke-width="1.2" />
+  <text x="538" y="138" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" letter-spacing="0.8">GITHUB ACTIVITY</text>
+  <circle cx="718" cy="134" r="4" fill="#00FFA3">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="538" y="162" fill="#00FFA3" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">ACTIVE &amp; COMMITTED</text>
+  <text x="538" y="182" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5">Consistent code deploy flow</text>
+
+  
+  <rect x="752" y="118" width="212" height="80" rx="6" fill="#0B1322" stroke="#1E293B" stroke-width="1.2" />
+  <text x="766" y="138" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" letter-spacing="0.8">SYSTEM ARCHITECTURE</text>
+  <circle cx="946" cy="134" r="4" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.3s" repeatCount="indefinite" />
+  </circle>
+  <text x="766" y="162" fill="#38BDF8" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">DSA-DRIVEN</text>
+  <text x="766" y="182" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5">Graph, Trie &amp; Heap engines</text>
+
+  
+  <rect x="524" y="212" width="212" height="80" rx="6" fill="#0B1322" stroke="#1E293B" stroke-width="1.2" />
+  <text x="538" y="232" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" letter-spacing="0.8">HACKATHON PROTOTYPE</text>
+  <circle cx="718" cy="228" r="4" fill="#FACC15">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <text x="538" y="256" fill="#FACC15" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">SATQUERY AI</text>
+  <text x="538" y="276" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5">Multimodal remote sensing</text>
+
+  
+  <rect x="752" y="212" width="212" height="80" rx="6" fill="#0B1322" stroke="#1E293B" stroke-width="1.2" />
+  <text x="766" y="232" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5" letter-spacing="0.8">HARDWARE &amp; COMPUTE</text>
+  <circle cx="946" cy="228" r="4" fill="#00FFA3">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.9s" repeatCount="indefinite" />
+  </circle>
+  <text x="766" y="256" fill="#00FFA3" font-family="&#39;Courier New&#39;, monospace" font-size="12.5" font-weight="bold">ESP32 &amp; GPU LABS</text>
+  <text x="766" y="276" fill="#64748B" font-family="&#39;Courier New&#39;, monospace" font-size="10.5">Memory &amp; matrix benchmarks</text>
+</svg>
