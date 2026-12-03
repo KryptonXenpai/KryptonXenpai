@@ -5,18 +5,18 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=TARGET%20RECON%20VIEWS&color=00b875&style=flat-square" alt="Profile Views" />
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <img src="https://komarev.com/ghpvc/?username=KryptonXenpai&label=TARGET%20RECON%20VIEWS&color=00b875&style=flat-square" alt="Profile Views" />
+  <a href="https://linkedin.com/in/swastik-satapathyvm">
     <img src="https://img.shields.io/badge/LinkedIn-050B14?style=flat-square&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" />
   </a>
   <a href="https://YOUR_PORTFOLIO_URL">
     <img src="https://img.shields.io/badge/Portfolio-050B14?style=flat-square&logo=googlechrome&logoColor=00FFA3" alt="Portfolio" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:satapathyswastik96@gmail.com">
     <img src="https://img.shields.io/badge/Encrypted%20Mail-050B14?style=flat-square&logo=gmail&logoColor=00FFA3" alt="Email" />
   </a>
-  <a href="https://youtube.com/@YOUR_CHANNEL">
-    <img src="https://img.shields.io/badge/YouTube-Gaming%20%26%20Tech-1D63B8?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
+  <a href="https://youtube.com/@SenpaiSpider">
+    <img src="https://img.shields.io/badge/YouTube%20%26%20Tech-1D63B8?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
 </div>
 
