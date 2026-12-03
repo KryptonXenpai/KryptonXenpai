@@ -127,3 +127,12 @@ Venue     : Chanakya University Hackathon (2026)
 Stack     : Python, Multimodal Vision-Language Models, Interactive Web UI
 Summary   : Built and pitched an interactive remote-sensing pipeline enabling natural-language
             queries over satellite imagery for rapid geospatial interpretation.
+```
+
+### 📡 0x06 · Live Telemetry & Activity
+
+<div align="center">
+  <img src="./assets/telemetry.svg" alt="AI Telemetry & Animated Radar" width="100%" />
+  <br/><br/>
+  <img src="./assets/metrics.svg" alt="Core Tech Stack & Developer Metrics" width="100%" />
+</div>
